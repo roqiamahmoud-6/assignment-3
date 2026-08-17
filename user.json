@@ -1,0 +1,32 @@
+[
+  {
+    "name": "roqia",
+    "id": 1,
+    "email": "roqia@gmail.com",
+    "age": 19
+  },
+  {
+    "name": "hawary",
+    "id": 2,
+    "email": "hawary@gmail.com",
+    "age": 22
+  },
+  {
+    "name": "rodina",
+    "id": 3,
+    "email": "rodina@gmail.com",
+    "age": 16
+  },
+  {
+    "name": "koko",
+    "id": 4,
+    "email": "bosy@gmail.com",
+    "age": 14
+  },
+  {
+    "name": "ffff",
+    "id": 6,
+    "email": "ffff@gmail.com",
+    "age": 33
+  }
+]

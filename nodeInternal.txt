@@ -1,0 +1,6 @@
+1 : Event loop is jop to take the operation takes time that finished to event queue and waits until thread free then sends it back to the thread
+2 : It is a library written in C or C++ that Node.js uses to handle time-consuming operations. Its importance is that it handles these operations instead of the thread having to stop and wait for each ope
+3 : The thread executes js operation and when thread show operatin that take time sends it to libuv to execute it and thread executes remaining operations without waiting when thread finish event loop send the operation takes time finished to thread
+4 : The Call Stack is place that code executes in it . The Event Queue is where the callback waits until the thread is free. the Event Loop, it is responsible for moving the callback to the thread
+5 : Thread Pool  tne place that libuv put  operations that takes time in it . Its default size is 4 threads.and change it by UV_THREADPOOL_SIZE=8 node+filename
+6 : Blocking: thread waits operation finished and Complete Remaining code  &  Non blocking: thread send it to libuv and complete the code without waiting it 
